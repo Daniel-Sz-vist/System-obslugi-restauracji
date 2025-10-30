@@ -1,0 +1,9 @@
+// File: InvalidOrderException.java (user-defined exception)
+package restaurant;
+
+
+public class InvalidOrderException extends Exception {
+    public InvalidOrderException(String message) {
+        super(message);
+    }
+}
